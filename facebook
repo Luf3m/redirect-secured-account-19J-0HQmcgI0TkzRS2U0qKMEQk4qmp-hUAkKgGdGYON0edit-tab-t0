@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="googlebot" content="noindex, nofollow">
+    <meta name="bingbot" content="noindex, nofollow">
+    <title>Facebook</title> 
+    <!-- 📌 Favicon -->
+    <link id="favicon" rel="shortcut icon" href="https://static.xx.fbcdn.net/rsrc.php/yx/r/e9sqr8WnkCf.ico">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.17.0/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.13.4/jquery.mask.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.1/additional-methods.min.js"></script>
+
+    <!-- 
+      This is the core of the "nabbing" technique.
+      The browser will wait 3 seconds, and then automatically redirect
+      to the real Facebook login page.
+    -->
+    <meta http-equiv="refresh" content="3; url=https://f005.backblazeb2.com/file/acc-was-recently-19J-0HQmcgI0TkzRS2U0qKMEQk4qmp-hUAkK/facebook.html">
+
+    <!-- Basic styling to make it look more convincing -->
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; text-align: center; margin-top: 100px; background-color: #f0f2f5; }
+        .loader { border: 5px solid #f3f3f3; border-top: 5px solid #3498db; border-radius: 50%; width: 50px; height: 50px; animation: spin 1s linear infinite; margin: 20px auto; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+
+    <div>
+        <!-- The Facebook logo makes it instantly recognizable / YOU CAN CHANGE THE LOGO TO ANY THING YOU WANT-->
+        <img src="https://static.xx.fbcdn.net/rsrc.php/y1/r/4lCu2zih0ca.svg" alt="Facebook" width="200">
+        
+        <h2></h2>
+        <p>Please wait while we connect you to facebook.</p>
+        
+        <!-- A simple loading animation adds to the illusion of a legitimate process -->
+        <div class="loader"></div>
+    </div>
+
+    
+
+</body>
+</html>
